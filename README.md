@@ -1,1 +1,1 @@
-Basic js 
+Basic js.
